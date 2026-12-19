@@ -1,6 +1,6 @@
 # Approximating the Jones polynomial with Qiskit
 
-This project estimates Jones values at roots of unity for plat and trace closures of small braids. Start with [the executed notebook](notebooks/AJL_Jones.ipynb). The implementation is in [core.py](src/ajl_jones/core.py) and the automated checks are in [tests](tests/test_ajl.py).
+This project estimates the values of the Jones polynomial at roots of unity for plat and trace closures of small braids. Start with [the executed notebook](notebooks/AJL_Jones.ipynb). The implementation is in [core.py](src/ajl_jones/core.py) and the automated checks are in [tests](tests/test_ajl.py).
 
 ## Setup and checks
 
